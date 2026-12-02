@@ -1,99 +1,121 @@
-<!-- 🌟 HEADER / HERO SECTION -->
+<!-- HEADER / HERO SECTION -->
 
-<h1 align="center">Hey there 👋, I'm <span style="color:#58a6ff;">Mahdi Karray</span></h1>
-<h3 align="center">🚀 Software Engineer | ⚙️ DevOps & Cloud | 🐳 Containerization & CI/CD Enthusiast</h3>
+<h1 align="center">Hey there 👋, I'm <a href="https://karraymahdi.vercel.app">Mahdi Karray</a></h1>
+<h3 align="center">Software Engineer · Open Source Contributor · Full-Stack &amp; DevOps</h3>
 
 <p align="center">
-  <a href="mailto:mahdii.karray@gmail.com"><img src="https://img.shields.io/badge/Email-%23EA4335.svg?&style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://linkedin.com/in/mahdi-karray"><img src="https://img.shields.io/badge/LinkedIn-%230A66C2.svg?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://instagram.com/mahdiikarray"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?&style=for-the-badge&logo=instagram&logoColor=white" /></a>
-  <a href="https://github.com/mahdikarray"><img src="https://img.shields.io/badge/GitHub-%23181717.svg?&style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://karraymahdi.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/mahdi-karray"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI+PHBhdGggZD0iTTE5IDNINWEyIDIgMCAwIDAtMiAydjE0YTIgMiAwIDAgMCAyIDJoMTRhMiAyIDAgMCAwIDItMlY1YTIgMiAwIDAgMC0yLTJ6TTguMyAxOC4zSDUuNlY5LjZoMi43djguN3pNNyA4LjRhMS42IDEuNiAwIDEgMSAwLTMuMiAxLjYgMS42IDAgMCAxIDAgMy4yem0xMS4zIDkuOWgtMi43di00LjJjMC0xIDAtMi4zLTEuNC0yLjNzLTEuNiAxLjEtMS42IDIuMnY0LjNIMUMuNlY5LjZoMi42djEuMmguMWMuNC0uNyAxLjMtMS40IDIuNi0xLjQgMi44IDAgMy4zIDEuOCAzLjMgNC4ydjQuN3oiLz48L3N2Zz4=" alt="LinkedIn" /></a>
+  <a href="mailto:mahdii.karray@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/mahdikarray"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://instagram.com/mahdiikarray"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
 
 ---
 
 ### 💫 About Me
 
-> Passionate about designing scalable applications and automating their lifecycle from code to production. 
-> I specialize in leveraging DevOps methodologies to build reliable CI/CD pipelines, improve code quality, and optimize system infrastructure. 
-> I love combining **creativity 🎨** with **logic ⚙️** to bring ideas to life through code.  
+> Software Engineer focused on building reliable full-stack systems, contributing to widely adopted open-source ecosystems, and automating delivery pipelines from code to production.
 
-- 🌱 Currently exploring **Next.js 15, Docker, and AI-driven web apps**
-- 💬 Ask me about **React, Next.js, Node.js, Laravel, Django, Spring Boot , Jenkins, Docker, Prometheus/Grafana, Microservices**
-- 🎯 Goal: **Create software that makes a real-world impact**
-- ⚡ Fun fact: I love dark themes, clean UI, and strong coffee ☕
+- 🔭 **Open Source:** Contributing bug fixes, reliability improvements, performance optimizations, and features to production ecosystems including **Redis (`node-redis`)**, **Supabase (`supabase-js`)**, **Fastify**, **Better Auth**, and **Cal.com**.
+- 🚀 **Building with:** **TypeScript, Next.js 16, React 19, Node.js, Python**, and modern cloud-native tooling.
+- ⚙️ **DevOps & Quality Engineering:** Designing CI/CD workflows, containerized deployments, and automated test suites (**Docker, Kubernetes/OpenShift, GitHub Actions, Tekton, Jenkins, Playwright, TDD/BDD, Prometheus/Grafana**).
+- 📍 Based in **Tunis, Tunisia** · Open to collaborating on open-source infrastructure and impactful software.
 
 ---
 
-### 🧠 Tech Stack
+## 🌍 Open Source Contributions
+
+Actively contributing to widely used developer tools and backend infrastructure — focusing on connection resilience, protocol/router edge cases, storage performance, and developer experience.
+
+<!-- OSS-START -->
+<p align="center">
+  <img src="https://img.shields.io/badge/Notable%20OSS%20Projects-5-58a6ff?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="Notable OSS Projects" />
+  <img src="https://img.shields.io/badge/Combined%20Repo%20Stars-141k%2B-e3b341?style=for-the-badge&logo=github&logoColor=white" alt="Combined Repo Stars" />
+  <img src="https://img.shields.io/badge/Merged%20PRs-2-8957e5?style=for-the-badge&logo=git&logoColor=white" alt="Merged PRs" />
+  <img src="https://img.shields.io/badge/Active%20PRs-11-238636?style=for-the-badge&logo=github&logoColor=white" alt="Active PRs" />
+</p>
+
+| Repository | Stars | Engineering Focus | Status |
+| :--- | :---: | :--- | :---: |
+| [**`redis/node-redis`**](https://github.com/redis/node-redis)<br/><sub>Redis Node.js Client · TypeScript</sub> | ![stars](https://img.shields.io/github/stars/redis/node-redis?style=flat-square&logo=github&label=&color=1f2937) | Socket lifecycle, Sentinel & Cluster Pub/Sub failover, client reliability | ![Merged](https://img.shields.io/badge/1%20Merged-8957e5?style=flat-square)<br/>![Open](https://img.shields.io/badge/3%20Open-238636?style=flat-square) |
+| [**`supabase/supabase-js`**](https://github.com/supabase/supabase-js)<br/><sub>Supabase JS Client · TypeScript</sub> | ![stars](https://img.shields.io/github/stars/supabase/supabase-js?style=flat-square&logo=github&label=&color=1f2937) | Storage byte-range & perf, PostgREST, Auth OAuth, Realtime presence | ![Merged](https://img.shields.io/badge/1%20Merged-8957e5?style=flat-square)<br/>![Open](https://img.shields.io/badge/5%20Open-238636?style=flat-square) |
+| [**`calcom/cal.diy`**](https://github.com/calcom/cal.diy)<br/><sub>Cal.com · TypeScript</sub> | ![stars](https://img.shields.io/github/stars/calcom/cal.diy?style=flat-square&logo=github&label=&color=1f2937) | Design system & autofill theme fidelity | ![Open](https://img.shields.io/badge/1%20Open-238636?style=flat-square) |
+| [**`fastify/fastify`**](https://github.com/fastify/fastify)<br/><sub>Fastify · JavaScript</sub> | ![stars](https://img.shields.io/github/stars/fastify/fastify?style=flat-square&logo=github&label=&color=1f2937) | Core 404 router & URL-matching option forwarding | ![Open](https://img.shields.io/badge/1%20Open-238636?style=flat-square) |
+| [**`better-auth/better-auth`**](https://github.com/better-auth/better-auth)<br/><sub>Better Auth · TypeScript</sub> | ![stars](https://img.shields.io/github/stars/better-auth/better-auth?style=flat-square&logo=github&label=&color=1f2937) | Session & API-key core database error propagation | ![Open](https://img.shields.io/badge/1%20Open-238636?style=flat-square) |
+
+#### Highlighted Pull Requests
+
+**[redis/node-redis](https://github.com/redis/node-redis)** <sub>(17.6k ★ · TypeScript)</sub>
+- ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square) [**#3691**](https://github.com/redis/node-redis/pull/3691) — fix(client): settle draining close() when socket drops or errors
+- ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#3694**](https://github.com/redis/node-redis/pull/3694) — test(client): cover quit() peer FIN and draining close() decode error
+- ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#3693**](https://github.com/redis/node-redis/pull/3693) — fix(sentinel): destroy still-connecting PubSub client in PubSubProxy.destroy()
+- ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#3690**](https://github.com/redis/node-redis/pull/3690) — fix(cluster): re-pick pub/sub node off unreachable nodes during topology refresh
+
+**[supabase/supabase-js](https://github.com/supabase/supabase-js)** <sub>(4.6k ★ · TypeScript)</sub>
+- ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square) [**#2925**](https://github.com/supabase/supabase-js/pull/2925) — docs(repo): fix npm badge URL in README and Node.js requirement in CONTRIBUTING
+- ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#2956**](https://github.com/supabase/supabase-js/pull/2956) — feat(storage): support byte range option in download()
+- ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#2955**](https://github.com/supabase/supabase-js/pull/2955) — feat(postgrest): expose urlLengthLimit and toURL() for pre-flight checks
+- ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#2954**](https://github.com/supabase/supabase-js/pull/2954) — feat(auth): accept optional jwt in oauth server methods
+- ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#2951**](https://github.com/supabase/supabase-js/pull/2951) — perf(storage): avoid Buffer polyfill in toBase64 and lazy-load iceberg-js
+- ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#2950**](https://github.com/supabase/supabase-js/pull/2950) — fix(realtime): allow adding presence callbacks after subscribe when presence is enabled
+
+**[calcom/cal.diy](https://github.com/calcom/cal.diy)** <sub>(50.5k ★ · TypeScript)</sub>
+- ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#30652**](https://github.com/calcom/cal.diy/pull/30652) — fix(ui): preserve theme text color on autofilled form fields
+
+**[fastify/fastify](https://github.com/fastify/fastify)** <sub>(37.5k ★ · JavaScript)</sub>
+- ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#7290**](https://github.com/fastify/fastify/pull/7290) — fix(four-oh-four): forward URL-matching routerOptions to 404 router
+
+**[better-auth/better-auth](https://github.com/better-auth/better-auth)** <sub>(31.0k ★ · TypeScript)</sub>
+- ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#13052**](https://github.com/better-auth/better-auth/pull/13052) — fix(core,api-key): propagate database errors in getSessionFromCtx and verifyApiKey
+<!-- OSS-END -->
+
+---
+
+## 🧠 Tech Stack & Engineering Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,next,angular,vue,nodejs,express,java,spring,python,php,laravel,django,mysql,postgres,mongodb,firebase,docker,git,linux,vscode,graphql,postman&perline=10" />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,vite,nodejs,express,nestjs,python,flask,django,java,spring,php,laravel,postgres,mysql,mongodb,redis,supabase,firebase,graphql,docker,kubernetes,githubactions,jenkins,linux,git,postman,vercel&perline=11" alt="Tech Stack Icons" />
+</p>
+
+<br/>
+
+<div align="center">
+
+| Domain | Core Tools & Technologies |
+| :--- | :--- |
+| **Backend & Data** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Fastify](https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=black) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) |
+| **Frontend** | ![Next.js](https://img.shields.io/badge/Next.js%2016-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React%2019-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) |
+| **DevOps & Cloud** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Tekton](https://img.shields.io/badge/Tekton-FD495C?style=flat-square&logo=tekton&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white) ![Linux](https://img.shields.io/badge/Ubuntu%20%2F%20Linux-E95420?style=flat-square&logo=ubuntu&logoColor=white) |
+| **Testing & QA** | ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=testinglibrary&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![Pytest](https://img.shields.io/badge/TDD%20%2F%20BDD-0A9EDC?style=flat-square&logo=pytest&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white) |
+
+</div>
+
+---
+
+## 📊 GitHub Analytics & Activity
+
+<p align="center">
+  <img width="49%" src="./assets/github-stats.svg" alt="Mahdi's GitHub Overview" />
+  <img width="49%" src="./assets/top-languages.svg" alt="Mahdi's Top Languages" />
+</p>
+
+<p align="center">
+  <img width="100%" src="./assets/activity-graph.svg" alt="30-Day Contribution Activity Graph" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=mahdikarray&theme=tokyonight&hide_border=true&background=0d1117&stroke=30363d&ring=58a6ff&fire=a371f7&currStreakLabel=58a6ff" alt="GitHub Streak Stats" />
 </p>
 
 ---
 
-### 🏆 Achievements & Trophies
-
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=mahdikarray&theme=discord&no-frame=true&no-bg=false&margin-w=10&row=1" alt="GitHub Trophies" />
-</p>
-
----
-
-### 📊 GitHub Stats & Streaks
-
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=mahdikarray&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="Mahdi's GitHub Stats" />
-  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=mahdikarray&theme=radical&hide_border=true" alt="GitHub Streak" />
+  <img src="https://komarev.com/ghpvc/?username=mahdikarray&label=Profile+Views&color=58a6ff&style=flat-square" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/mahdikarray?label=Followers&color=8957e5&style=flat-square" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/mahdikarray?affiliations=OWNER%2CCOLLABORATOR&color=238636&style=flat-square" alt="Stars" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahdikarray&langs_count=10&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
+  <sub>Crafted by <a href="https://github.com/mahdikarray">Mahdi Karray</a> · Open source contributions &amp; analytics auto-synced via GitHub Actions</sub>
 </p>
-
----
-
-### 🌐 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mahdikarray&theme=tokyo-night&area=true&hide_border=true" alt="GitHub Activity Graph" />
-</p>
-
----
-
-### ⚙️ Tools & Platforms I Use
-
-<p align="center">
-  <img src="https://img.shields.io/badge/OS-Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Editor-VSCode-0078d7?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Cloud-Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Container-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Backend-Node.js-43853D?style=for-the-badge&logo=node-dot-js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Framework-Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white"/>
-</p>
-
----
-
-### 🧩 Fun Corner
-
-<p align="center">
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="50">
-</p>
-
-> “First, solve the problem. Then, write the code.” – John Johnson  
-> “Programming isn’t about what you know; it’s about what you can figure out.”
-
----
-
-### 🪄 GitHub Badges & Stats Footer
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mahdikarray&label=Profile+Views&color=blueviolet&style=flat-square" />
-  <img src="https://img.shields.io/github/followers/mahdikarray?label=Followers&style=flat-square" />
-  <img src="https://img.shields.io/github/stars/mahdikarray?affiliations=OWNER%2CCOLLABORATOR&style=flat-square" />
-</p>
-
----
-
-<h3 align="center">✨ Crafted with ❤️ by <a href="https://github.com/mahdikarray">Mahdi Karray</a> ✨</h3>

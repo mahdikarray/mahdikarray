@@ -1,0 +1,49 @@
+<svg width="440" height="205" viewBox="0 0 440 205" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mahdi Karray GitHub Overview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="440" y2="205" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="100%" stop-color="#131926" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="440" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#58a6ff" />
+      <stop offset="50%" stop-color="#a371f7" />
+      <stop offset="100%" stop-color="#3fb950" />
+    </linearGradient>
+  </defs>
+  <style>
+    .title { font: 700 15px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #e6edf3; }
+    .sub { font: 500 11px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; fill: #8b949e; }
+    .label { font: 500 12.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #c9d1d9; }
+    .value { font: 700 12.5px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; fill: #f0f6fc; }
+  </style>
+  <rect x="0.5" y="0.5" width="439" height="204" rx="12" fill="url(#bg)" stroke="#30363d" />
+  <rect x="1" y="1" width="438" height="3" rx="1.5" fill="url(#accent)" />
+  <text x="24" y="34" class="title">GitHub Engineering Overview</text>
+  <text x="416" y="34" text-anchor="end" class="sub">@mahdikarray</text>
+  <line x1="24" y1="45" x2="416" y2="45" stroke="#21262d" stroke-width="1" />
+  <g transform="translate(24, 66)">
+    <circle cx="5" cy="-4" r="4" fill="#58a6ff" />
+    <text x="18" y="0" class="label">Contributions (Past Year)</text>
+    <text x="392" y="0" text-anchor="end" class="value">414</text>
+  </g>
+  <g transform="translate(24, 93)">
+    <circle cx="5" cy="-4" r="4" fill="#79c0ff" />
+    <text x="18" y="0" class="label">Commits (Public + Private)</text>
+    <text x="392" y="0" text-anchor="end" class="value">361</text>
+  </g>
+  <g transform="translate(24, 120)">
+    <circle cx="5" cy="-4" r="4" fill="#e3b341" />
+    <text x="18" y="0" class="label">Notable OSS Projects</text>
+    <text x="392" y="0" text-anchor="end" class="value">5 (141.2k ★)</text>
+  </g>
+  <g transform="translate(24, 147)">
+    <circle cx="5" cy="-4" r="4" fill="#a371f7" />
+    <text x="18" y="0" class="label">External OSS PRs</text>
+    <text x="392" y="0" text-anchor="end" class="value">2 Merged · 11 Open</text>
+  </g>
+  <g transform="translate(24, 174)">
+    <circle cx="5" cy="-4" r="4" fill="#3fb950" />
+    <text x="18" y="0" class="label">Owned Repositories</text>
+    <text x="392" y="0" text-anchor="end" class="value">57</text>
+  </g>
+</svg>

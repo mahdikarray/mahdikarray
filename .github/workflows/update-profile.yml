@@ -1,0 +1,40 @@
+name: Update GitHub Profile README & Stats
+
+on:
+  schedule:
+    # Run daily at 06:00 UTC
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-profile:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Sync OSS contributions & regenerate analytics SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || github.token }}
+          GITHUB_USERNAME: mahdikarray
+        run: node scripts/update-profile.mjs
+
+      - name: Commit and push updates if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: sync OSS contributions and analytics cards"
+            git push
+          else
+            echo "No changes to commit."
+          fi
