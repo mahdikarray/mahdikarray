@@ -22,44 +22,44 @@
   <rect x="0.5" y="0.5" width="439" height="204" rx="12" fill="url(#bg2)" stroke="#30363d" />
   <rect x="1" y="1" width="438" height="3" rx="1.5" fill="url(#accent2)" />
   <text x="24" y="34" class="title">Most Used Languages</text>
-  <text x="416" y="34" text-anchor="end" class="sub">57 Owned Repos</text>
+  <text x="416" y="34" text-anchor="end" class="sub">15 Owned Repos</text>
   <line x1="24" y1="45" x2="416" y2="45" stroke="#21262d" stroke-width="1" />
   <g transform="translate(24, 62)" clip-path="url(#barClip)">
-      <rect x="0.0" y="0" width="207.7" height="10" fill="#f1e05a" />
-      <rect x="207.7" y="0" width="79.8" height="10" fill="#c6538c" />
-      <rect x="287.5" y="0" width="49.9" height="10" fill="#3178c6" />
-      <rect x="337.3" y="0" width="37.7" height="10" fill="#663399" />
-      <rect x="375.1" y="0" width="9.4" height="10" fill="#f7523f" />
-      <rect x="384.5" y="0" width="7.5" height="10" fill="#b07219" />
+      <rect x="0.0" y="0" width="143.8" height="10" fill="#3178c6" />
+      <rect x="143.8" y="0" width="100.4" height="10" fill="#b07219" />
+      <rect x="244.2" y="0" width="55.5" height="10" fill="#e34c26" />
+      <rect x="299.7" y="0" width="35.5" height="10" fill="#3572A5" />
+      <rect x="335.2" y="0" width="34.6" height="10" fill="#f1e05a" />
+      <rect x="369.8" y="0" width="22.2" height="10" fill="#c6538c" />
   </g>
   <g transform="translate(24, 102)">
-    <circle cx="5" cy="-4" r="4.5" fill="#f1e05a" />
-    <text x="16" y="0" class="lang">JavaScript</text>
-    <text x="180" y="0" text-anchor="end" class="pct">53.0%</text>
-  </g>
-  <g transform="translate(224, 102)">
-    <circle cx="5" cy="-4" r="4.5" fill="#c6538c" />
-    <text x="16" y="0" class="lang">SCSS</text>
-    <text x="192" y="0" text-anchor="end" class="pct">20.4%</text>
-  </g>
-  <g transform="translate(24, 132)">
     <circle cx="5" cy="-4" r="4.5" fill="#3178c6" />
     <text x="16" y="0" class="lang">TypeScript</text>
-    <text x="180" y="0" text-anchor="end" class="pct">12.7%</text>
+    <text x="180" y="0" text-anchor="end" class="pct">36.7%</text>
   </g>
-  <g transform="translate(224, 132)">
-    <circle cx="5" cy="-4" r="4.5" fill="#663399" />
-    <text x="16" y="0" class="lang">CSS</text>
-    <text x="192" y="0" text-anchor="end" class="pct">9.6%</text>
-  </g>
-  <g transform="translate(24, 162)">
-    <circle cx="5" cy="-4" r="4.5" fill="#f7523f" />
-    <text x="16" y="0" class="lang">Blade</text>
-    <text x="180" y="0" text-anchor="end" class="pct">2.4%</text>
-  </g>
-  <g transform="translate(224, 162)">
+  <g transform="translate(224, 102)">
     <circle cx="5" cy="-4" r="4.5" fill="#b07219" />
     <text x="16" y="0" class="lang">Java</text>
-    <text x="192" y="0" text-anchor="end" class="pct">1.9%</text>
+    <text x="192" y="0" text-anchor="end" class="pct">25.6%</text>
+  </g>
+  <g transform="translate(24, 132)">
+    <circle cx="5" cy="-4" r="4.5" fill="#e34c26" />
+    <text x="16" y="0" class="lang">HTML</text>
+    <text x="180" y="0" text-anchor="end" class="pct">14.2%</text>
+  </g>
+  <g transform="translate(224, 132)">
+    <circle cx="5" cy="-4" r="4.5" fill="#3572A5" />
+    <text x="16" y="0" class="lang">Python</text>
+    <text x="192" y="0" text-anchor="end" class="pct">9.1%</text>
+  </g>
+  <g transform="translate(24, 162)">
+    <circle cx="5" cy="-4" r="4.5" fill="#f1e05a" />
+    <text x="16" y="0" class="lang">JavaScript</text>
+    <text x="180" y="0" text-anchor="end" class="pct">8.8%</text>
+  </g>
+  <g transform="translate(224, 162)">
+    <circle cx="5" cy="-4" r="4.5" fill="#c6538c" />
+    <text x="16" y="0" class="lang">SCSS</text>
+    <text x="192" y="0" text-anchor="end" class="pct">5.7%</text>
   </g>
 </svg>
