@@ -108,12 +108,18 @@ function formatNumber(n) {
 
 async function fetchExternalPRs() {
   const q = encodeURIComponent(`author:${USERNAME} type:pr -user:${USERNAME}`);
-  const search = await ghFetch(
-    `https://api.github.com/search/issues?q=${q}&sort=created&order=desc&per_page=100`
-  );
+  const allItems = [];
+  for (let page = 1; page <= 5; page++) {
+    const search = await ghFetch(
+      `https://api.github.com/search/issues?q=${q}&sort=updated&order=desc&per_page=100&page=${page}`
+    );
+    const batch = search.items || [];
+    allItems.push(...batch);
+    if (batch.length < 100) break;
+  }
 
   // Keep merged or currently open PRs (skip closed-without-merge)
-  const relevant = (search.items || []).filter(
+  const relevant = allItems.filter(
     (item) => item.state === 'open' || Boolean(item.pull_request?.merged_at)
   );
 
@@ -142,9 +148,12 @@ async function fetchExternalPRs() {
       if ((repo.stargazers_count || 0) < MIN_NOTABLE_STARS && !REPO_METADATA[fullName]) {
         continue;
       }
-      // Sort PRs: merged first (newest first), then open (newest first)
+      // Sort PRs: merged first (newest merged first), then open (newest created first)
       entry.prs.sort((a, b) => {
         if (a.merged !== b.merged) return a.merged ? -1 : 1;
+        if (a.merged && b.merged) {
+          return new Date(b.mergedAt) - new Date(a.mergedAt);
+        }
         return new Date(b.createdAt) - new Date(a.createdAt);
       });
       enriched.push({
