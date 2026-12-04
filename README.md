@@ -30,16 +30,17 @@ Actively contributing to widely used developer tools and backend infrastructure 
 
 <!-- OSS-START -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Notable%20OSS%20Projects-5-58a6ff?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="Notable OSS Projects" />
-  <img src="https://img.shields.io/badge/Combined%20Repo%20Stars-141k%2B-e3b341?style=for-the-badge&logo=github&logoColor=white" alt="Combined Repo Stars" />
+  <img src="https://img.shields.io/badge/Notable%20OSS%20Projects-6-58a6ff?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="Notable OSS Projects" />
+  <img src="https://img.shields.io/badge/Combined%20Repo%20Stars-261k%2B-e3b341?style=for-the-badge&logo=github&logoColor=white" alt="Combined Repo Stars" />
   <img src="https://img.shields.io/badge/Merged%20PRs-5-8957e5?style=for-the-badge&logo=git&logoColor=white" alt="Merged PRs" />
-  <img src="https://img.shields.io/badge/Active%20PRs-8-238636?style=for-the-badge&logo=github&logoColor=white" alt="Active PRs" />
+  <img src="https://img.shields.io/badge/Active%20PRs-9-238636?style=for-the-badge&logo=github&logoColor=white" alt="Active PRs" />
 </p>
 
 | Repository | Stars | Engineering Focus | Status |
 | :--- | :---: | :--- | :---: |
 | [**`redis/node-redis`**](https://github.com/redis/node-redis)<br/><sub>Redis Node.js Client · TypeScript</sub> | ![stars](https://img.shields.io/github/stars/redis/node-redis?style=flat-square&logo=github&label=&color=1f2937) | Socket lifecycle, Sentinel & Cluster Pub/Sub failover, client reliability | ![Merged](https://img.shields.io/badge/4%20Merged-8957e5?style=flat-square) |
 | [**`supabase/supabase-js`**](https://github.com/supabase/supabase-js)<br/><sub>Supabase JS Client · TypeScript</sub> | ![stars](https://img.shields.io/github/stars/supabase/supabase-js?style=flat-square&logo=github&label=&color=1f2937) | Storage byte-range & perf, PostgREST, Auth OAuth, Realtime presence | ![Merged](https://img.shields.io/badge/1%20Merged-8957e5?style=flat-square)<br/>![Open](https://img.shields.io/badge/5%20Open-238636?style=flat-square) |
+| [**`mrdoob/three.js`**](https://github.com/mrdoob/three.js)<br/><sub>three.js · JavaScript</sub> | ![stars](https://img.shields.io/github/stars/mrdoob/three.js?style=flat-square&logo=github&label=&color=1f2937) | JavaScript 3D Library. | ![Open](https://img.shields.io/badge/1%20Open-238636?style=flat-square) |
 | [**`calcom/cal.diy`**](https://github.com/calcom/cal.diy)<br/><sub>Cal.com · TypeScript</sub> | ![stars](https://img.shields.io/github/stars/calcom/cal.diy?style=flat-square&logo=github&label=&color=1f2937) | Design system & autofill theme fidelity | ![Open](https://img.shields.io/badge/1%20Open-238636?style=flat-square) |
 | [**`fastify/fastify`**](https://github.com/fastify/fastify)<br/><sub>Fastify · JavaScript</sub> | ![stars](https://img.shields.io/github/stars/fastify/fastify?style=flat-square&logo=github&label=&color=1f2937) | Core 404 router & URL-matching option forwarding | ![Open](https://img.shields.io/badge/1%20Open-238636?style=flat-square) |
 | [**`better-auth/better-auth`**](https://github.com/better-auth/better-auth)<br/><sub>Better Auth · TypeScript</sub> | ![stars](https://img.shields.io/github/stars/better-auth/better-auth?style=flat-square&logo=github&label=&color=1f2937) | Session & API-key core database error propagation | ![Open](https://img.shields.io/badge/1%20Open-238636?style=flat-square) |
@@ -59,6 +60,9 @@ Actively contributing to widely used developer tools and backend infrastructure 
 - ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#2954**](https://github.com/supabase/supabase-js/pull/2954) — feat(auth): accept optional jwt in oauth server methods
 - ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#2951**](https://github.com/supabase/supabase-js/pull/2951) — perf(storage): avoid Buffer polyfill in toBase64 and lazy-load iceberg-js
 - ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#2950**](https://github.com/supabase/supabase-js/pull/2950) — fix(realtime): allow adding presence callbacks after subscribe when presence is enabled
+
+**[mrdoob/three.js](https://github.com/mrdoob/three.js)** <sub>(120.2k ★ · JavaScript)</sub>
+- ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#35818**](https://github.com/mrdoob/three.js/pull/35818) — NodeBuilder: Register struct types on demand across shader stages.
 
 **[calcom/cal.diy](https://github.com/calcom/cal.diy)** <sub>(50.6k ★ · TypeScript)</sub>
 - ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#30652**](https://github.com/calcom/cal.diy/pull/30652) — fix(ui): preserve theme text color on autofilled form fields
