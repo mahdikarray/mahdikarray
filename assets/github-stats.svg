@@ -24,12 +24,12 @@
   <g transform="translate(24, 66)">
     <circle cx="5" cy="-4" r="4" fill="#58a6ff" />
     <text x="18" y="0" class="label">Contributions (Past Year)</text>
-    <text x="392" y="0" text-anchor="end" class="value">428</text>
+    <text x="392" y="0" text-anchor="end" class="value">427</text>
   </g>
   <g transform="translate(24, 93)">
     <circle cx="5" cy="-4" r="4" fill="#79c0ff" />
     <text x="18" y="0" class="label">Commits (Public + Private)</text>
-    <text x="392" y="0" text-anchor="end" class="value">369</text>
+    <text x="392" y="0" text-anchor="end" class="value">368</text>
   </g>
   <g transform="translate(24, 120)">
     <circle cx="5" cy="-4" r="4" fill="#e3b341" />
