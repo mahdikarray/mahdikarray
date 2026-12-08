@@ -60,7 +60,7 @@ Actively contributing to widely used developer tools and backend infrastructure 
 - ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#2951**](https://github.com/supabase/supabase-js/pull/2951) — perf(storage): avoid Buffer polyfill in toBase64 and lazy-load iceberg-js
 - ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#2950**](https://github.com/supabase/supabase-js/pull/2950) — fix(realtime): allow adding presence callbacks after subscribe when presence is enabled
 
-**[calcom/cal.diy](https://github.com/calcom/cal.diy)** <sub>(50.6k ★ · TypeScript)</sub>
+**[calcom/cal.diy](https://github.com/calcom/cal.diy)** <sub>(50.7k ★ · TypeScript)</sub>
 - ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#30652**](https://github.com/calcom/cal.diy/pull/30652) — fix(ui): preserve theme text color on autofilled form fields
 
 **[fastify/fastify](https://github.com/fastify/fastify)** <sub>(37.5k ★ · JavaScript)</sub>
