@@ -33,12 +33,12 @@ Actively contributing to widely used developer tools and backend infrastructure 
   <img src="https://img.shields.io/badge/Notable%20OSS%20Projects-6-58a6ff?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="Notable OSS Projects" />
   <img src="https://img.shields.io/badge/Combined%20Repo%20Stars-169k%2B-e3b341?style=for-the-badge&logo=github&logoColor=white" alt="Combined Repo Stars" />
   <img src="https://img.shields.io/badge/Merged%20PRs-6-8957e5?style=for-the-badge&logo=git&logoColor=white" alt="Merged PRs" />
-  <img src="https://img.shields.io/badge/Active%20PRs-9-238636?style=for-the-badge&logo=github&logoColor=white" alt="Active PRs" />
+  <img src="https://img.shields.io/badge/Active%20PRs-10-238636?style=for-the-badge&logo=github&logoColor=white" alt="Active PRs" />
 </p>
 
 | Repository | Stars | Engineering Focus | Status |
 | :--- | :---: | :--- | :---: |
-| [**`recharts/recharts`**](https://github.com/recharts/recharts)<br/><sub>recharts · TypeScript</sub> | ![stars](https://img.shields.io/github/stars/recharts/recharts?style=flat-square&logo=github&label=&color=1f2937) | Redefined chart library built with React and D3 | ![Merged](https://img.shields.io/badge/1%20Merged-8957e5?style=flat-square)<br/>![Open](https://img.shields.io/badge/1%20Open-238636?style=flat-square) |
+| [**`recharts/recharts`**](https://github.com/recharts/recharts)<br/><sub>recharts · TypeScript</sub> | ![stars](https://img.shields.io/github/stars/recharts/recharts?style=flat-square&logo=github&label=&color=1f2937) | Redefined chart library built with React and D3 | ![Merged](https://img.shields.io/badge/1%20Merged-8957e5?style=flat-square)<br/>![Open](https://img.shields.io/badge/2%20Open-238636?style=flat-square) |
 | [**`redis/node-redis`**](https://github.com/redis/node-redis)<br/><sub>Redis Node.js Client · TypeScript</sub> | ![stars](https://img.shields.io/github/stars/redis/node-redis?style=flat-square&logo=github&label=&color=1f2937) | Socket lifecycle, Sentinel & Cluster Pub/Sub failover, client reliability | ![Merged](https://img.shields.io/badge/4%20Merged-8957e5?style=flat-square) |
 | [**`supabase/supabase-js`**](https://github.com/supabase/supabase-js)<br/><sub>Supabase JS Client · TypeScript</sub> | ![stars](https://img.shields.io/github/stars/supabase/supabase-js?style=flat-square&logo=github&label=&color=1f2937) | Storage byte-range & perf, PostgREST, Auth OAuth, Realtime presence | ![Merged](https://img.shields.io/badge/1%20Merged-8957e5?style=flat-square)<br/>![Open](https://img.shields.io/badge/5%20Open-238636?style=flat-square) |
 | [**`calcom/cal.diy`**](https://github.com/calcom/cal.diy)<br/><sub>Cal.com · TypeScript</sub> | ![stars](https://img.shields.io/github/stars/calcom/cal.diy?style=flat-square&logo=github&label=&color=1f2937) | Design system & autofill theme fidelity | ![Open](https://img.shields.io/badge/1%20Open-238636?style=flat-square) |
@@ -49,6 +49,7 @@ Actively contributing to widely used developer tools and backend infrastructure 
 
 **[recharts/recharts](https://github.com/recharts/recharts)** <sub>(27.9k ★ · TypeScript)</sub>
 - ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square) [**#8519**](https://github.com/recharts/recharts/pull/8519) — fix(build): preserve process.env.NODE_ENV in es6 and lib builds
+- ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#8527**](https://github.com/recharts/recharts/pull/8527) — perf: replace remaining es-toolkit/compat helpers with core es-toolkit
 - ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#8520**](https://github.com/recharts/recharts/pull/8520) — refactor(state): drop runtime immer import and move immer to devDependencies
 
 **[redis/node-redis](https://github.com/redis/node-redis)** <sub>(17.6k ★ · TypeScript)</sub>
