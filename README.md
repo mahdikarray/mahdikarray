@@ -72,7 +72,7 @@ Actively contributing to widely used developer tools and backend infrastructure 
 **[fastify/fastify](https://github.com/fastify/fastify)** <sub>(37.5k ★ · JavaScript)</sub>
 - ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#7290**](https://github.com/fastify/fastify/pull/7290) — fix(four-oh-four): forward URL-matching routerOptions to 404 router
 
-**[better-auth/better-auth](https://github.com/better-auth/better-auth)** <sub>(31.0k ★ · TypeScript)</sub>
+**[better-auth/better-auth](https://github.com/better-auth/better-auth)** <sub>(31.1k ★ · TypeScript)</sub>
 - ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#13052**](https://github.com/better-auth/better-auth/pull/13052) — fix(core,api-key): propagate database errors in getSessionFromCtx and verifyApiKey
 <!-- OSS-END -->
 
