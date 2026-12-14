@@ -32,8 +32,8 @@ Actively contributing to widely used developer tools and backend infrastructure 
 <p align="center">
   <img src="https://img.shields.io/badge/Notable%20OSS%20Projects-7-58a6ff?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="Notable OSS Projects" />
   <img src="https://img.shields.io/badge/Combined%20Repo%20Stars-169k%2B-e3b341?style=for-the-badge&logo=github&logoColor=white" alt="Combined Repo Stars" />
-  <img src="https://img.shields.io/badge/Merged%20PRs-8-8957e5?style=for-the-badge&logo=git&logoColor=white" alt="Merged PRs" />
-  <img src="https://img.shields.io/badge/Active%20PRs-12-238636?style=for-the-badge&logo=github&logoColor=white" alt="Active PRs" />
+  <img src="https://img.shields.io/badge/Merged%20PRs-10-8957e5?style=for-the-badge&logo=git&logoColor=white" alt="Merged PRs" />
+  <img src="https://img.shields.io/badge/Active%20PRs-19-238636?style=for-the-badge&logo=github&logoColor=white" alt="Active PRs" />
 </p>
 
 | Repository | Stars | Engineering Focus | Status |
@@ -41,10 +41,10 @@ Actively contributing to widely used developer tools and backend infrastructure 
 | [**`recharts/recharts`**](https://github.com/recharts/recharts)<br/><sub>recharts · TypeScript</sub> | ![stars](https://img.shields.io/github/stars/recharts/recharts?style=flat-square&logo=github&label=&color=1f2937) | Redefined chart library built with React and D3 | ![Merged](https://img.shields.io/badge/3%20Merged-8957e5?style=flat-square) |
 | [**`redis/node-redis`**](https://github.com/redis/node-redis)<br/><sub>Redis Node.js Client · TypeScript</sub> | ![stars](https://img.shields.io/github/stars/redis/node-redis?style=flat-square&logo=github&label=&color=1f2937) | Socket lifecycle, Sentinel & Cluster Pub/Sub failover, client reliability | ![Merged](https://img.shields.io/badge/4%20Merged-8957e5?style=flat-square) |
 | [**`supabase/supabase-js`**](https://github.com/supabase/supabase-js)<br/><sub>Supabase JS Client · TypeScript</sub> | ![stars](https://img.shields.io/github/stars/supabase/supabase-js?style=flat-square&logo=github&label=&color=1f2937) | Storage byte-range & perf, PostgREST, Auth OAuth, Realtime presence | ![Merged](https://img.shields.io/badge/1%20Merged-8957e5?style=flat-square)<br/>![Open](https://img.shields.io/badge/5%20Open-238636?style=flat-square) |
+| [**`HiveForensics-AI/knolo-core`**](https://github.com/HiveForensics-AI/knolo-core)<br/><sub>knolo-core · JavaScript</sub> | ![stars](https://img.shields.io/github/stars/HiveForensics-AI/knolo-core?style=flat-square&logo=github&label=&color=1f2937) | The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required. | ![Merged](https://img.shields.io/badge/2%20Merged-8957e5?style=flat-square)<br/>![Open](https://img.shields.io/badge/11%20Open-238636?style=flat-square) |
 | [**`calcom/cal.diy`**](https://github.com/calcom/cal.diy)<br/><sub>Cal.com · TypeScript</sub> | ![stars](https://img.shields.io/github/stars/calcom/cal.diy?style=flat-square&logo=github&label=&color=1f2937) | Design system & autofill theme fidelity | ![Open](https://img.shields.io/badge/1%20Open-238636?style=flat-square) |
 | [**`fastify/fastify`**](https://github.com/fastify/fastify)<br/><sub>Fastify · JavaScript</sub> | ![stars](https://img.shields.io/github/stars/fastify/fastify?style=flat-square&logo=github&label=&color=1f2937) | Core 404 router & URL-matching option forwarding | ![Open](https://img.shields.io/badge/1%20Open-238636?style=flat-square) |
 | [**`better-auth/better-auth`**](https://github.com/better-auth/better-auth)<br/><sub>Better Auth · TypeScript</sub> | ![stars](https://img.shields.io/github/stars/better-auth/better-auth?style=flat-square&logo=github&label=&color=1f2937) | Session & API-key core database error propagation | ![Open](https://img.shields.io/badge/1%20Open-238636?style=flat-square) |
-| [**`HiveForensics-AI/knolo-core`**](https://github.com/HiveForensics-AI/knolo-core)<br/><sub>knolo-core · JavaScript</sub> | ![stars](https://img.shields.io/github/stars/HiveForensics-AI/knolo-core?style=flat-square&logo=github&label=&color=1f2937) | The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required. | ![Open](https://img.shields.io/badge/4%20Open-238636?style=flat-square) |
 
 #### Highlighted Pull Requests
 
@@ -67,6 +67,21 @@ Actively contributing to widely used developer tools and backend infrastructure 
 - ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#2951**](https://github.com/supabase/supabase-js/pull/2951) — perf(storage): avoid Buffer polyfill in toBase64 and lazy-load iceberg-js
 - ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#2950**](https://github.com/supabase/supabase-js/pull/2950) — fix(realtime): allow adding presence callbacks after subscribe when presence is enabled
 
+**[HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core)** <sub>(203 ★ · JavaScript)</sub>
+- ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square) [**#826**](https://github.com/HiveForensics-AI/knolo-core/pull/826) — fix(cli): reject cross-subcommand flags and extra arguments in knolo persona (#294)
+- ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square) [**#777**](https://github.com/HiveForensics-AI/knolo-core/pull/777) — fix(core): require own view keys in V5 merge planning and resolution (#294)
+- ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#863**](https://github.com/HiveForensics-AI/knolo-core/pull/863) — fix(core): detect CRLF citation headers and control-separated chunk secrets in V5 publish check (#294)
+- ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#862**](https://github.com/HiveForensics-AI/knolo-core/pull/862) — fix(core): make V5 EQL mixed-scalar ordering locale-independent and harden scalar comparisons (#294)
+- ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#861**](https://github.com/HiveForensics-AI/knolo-core/pull/861) — fix(core): deduplicate case-colliding field postings and use own lookups in V5 query index (#294)
+- ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#859**](https://github.com/HiveForensics-AI/knolo-core/pull/859) — fix(cli): reject unknown options before missing-value checks in knolo kar (#294)
+- ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#858**](https://github.com/HiveForensics-AI/knolo-core/pull/858) — fix(cli): reject unknown and cross-subcommand flags and extra arguments in knolo skill (#294)
+- ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#857**](https://github.com/HiveForensics-AI/knolo-core/pull/857) — fix(n8n): bound KAR graph reads, enforce fatal UTF-8, and require own evidence/dossier fields (#294)
+- ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#828**](https://github.com/HiveForensics-AI/knolo-core/pull/828) — fix(cli): reject unknown options before value checks and enforce fatal UTF-8 in knolo research (#294)
+- ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#823**](https://github.com/HiveForensics-AI/knolo-core/pull/823) — fix(openai-agents): bound config and graph reads, enforce fatal UTF-8, and require own evidence fields (#294)
+- ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#778**](https://github.com/HiveForensics-AI/knolo-core/pull/778) — fix(cli): reject ignored cross-subcommand flags in receipt and mount (#294)
+- ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#770**](https://github.com/HiveForensics-AI/knolo-core/pull/770) — feat(examples): add Amazon Q Developer CLI MCP config, doc, and smoke test (Lane 2, #294)
+- ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#765**](https://github.com/HiveForensics-AI/knolo-core/pull/765) — ci: run core, cli, box, and mcp unit tests on Windows and macOS (#297)
+
 **[calcom/cal.diy](https://github.com/calcom/cal.diy)** <sub>(50.8k ★ · TypeScript)</sub>
 - ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#30652**](https://github.com/calcom/cal.diy/pull/30652) — fix(ui): preserve theme text color on autofilled form fields
 
@@ -75,12 +90,6 @@ Actively contributing to widely used developer tools and backend infrastructure 
 
 **[better-auth/better-auth](https://github.com/better-auth/better-auth)** <sub>(31.1k ★ · TypeScript)</sub>
 - ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#13052**](https://github.com/better-auth/better-auth/pull/13052) — fix(core,api-key): propagate database errors in getSessionFromCtx and verifyApiKey
-
-**[HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core)** <sub>(203 ★ · JavaScript)</sub>
-- ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#778**](https://github.com/HiveForensics-AI/knolo-core/pull/778) — fix(cli): reject ignored cross-subcommand flags in receipt and mount (#294)
-- ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#777**](https://github.com/HiveForensics-AI/knolo-core/pull/777) — fix(core): require own view keys in V5 merge planning and resolution (#294)
-- ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#770**](https://github.com/HiveForensics-AI/knolo-core/pull/770) — feat(examples): add Amazon Q Developer CLI MCP config, doc, and smoke test (Lane 2, #294)
-- ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#765**](https://github.com/HiveForensics-AI/knolo-core/pull/765) — ci: run core, cli, box, and mcp unit tests on Windows and macOS (#297)
 <!-- OSS-END -->
 
 ---
