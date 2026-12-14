@@ -30,10 +30,10 @@ Actively contributing to widely used developer tools and backend infrastructure 
 
 <!-- OSS-START -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Notable%20OSS%20Projects-6-58a6ff?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="Notable OSS Projects" />
+  <img src="https://img.shields.io/badge/Notable%20OSS%20Projects-7-58a6ff?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="Notable OSS Projects" />
   <img src="https://img.shields.io/badge/Combined%20Repo%20Stars-169k%2B-e3b341?style=for-the-badge&logo=github&logoColor=white" alt="Combined Repo Stars" />
   <img src="https://img.shields.io/badge/Merged%20PRs-8-8957e5?style=for-the-badge&logo=git&logoColor=white" alt="Merged PRs" />
-  <img src="https://img.shields.io/badge/Active%20PRs-8-238636?style=for-the-badge&logo=github&logoColor=white" alt="Active PRs" />
+  <img src="https://img.shields.io/badge/Active%20PRs-12-238636?style=for-the-badge&logo=github&logoColor=white" alt="Active PRs" />
 </p>
 
 | Repository | Stars | Engineering Focus | Status |
@@ -44,6 +44,7 @@ Actively contributing to widely used developer tools and backend infrastructure 
 | [**`calcom/cal.diy`**](https://github.com/calcom/cal.diy)<br/><sub>Cal.com · TypeScript</sub> | ![stars](https://img.shields.io/github/stars/calcom/cal.diy?style=flat-square&logo=github&label=&color=1f2937) | Design system & autofill theme fidelity | ![Open](https://img.shields.io/badge/1%20Open-238636?style=flat-square) |
 | [**`fastify/fastify`**](https://github.com/fastify/fastify)<br/><sub>Fastify · JavaScript</sub> | ![stars](https://img.shields.io/github/stars/fastify/fastify?style=flat-square&logo=github&label=&color=1f2937) | Core 404 router & URL-matching option forwarding | ![Open](https://img.shields.io/badge/1%20Open-238636?style=flat-square) |
 | [**`better-auth/better-auth`**](https://github.com/better-auth/better-auth)<br/><sub>Better Auth · TypeScript</sub> | ![stars](https://img.shields.io/github/stars/better-auth/better-auth?style=flat-square&logo=github&label=&color=1f2937) | Session & API-key core database error propagation | ![Open](https://img.shields.io/badge/1%20Open-238636?style=flat-square) |
+| [**`HiveForensics-AI/knolo-core`**](https://github.com/HiveForensics-AI/knolo-core)<br/><sub>knolo-core · JavaScript</sub> | ![stars](https://img.shields.io/github/stars/HiveForensics-AI/knolo-core?style=flat-square&logo=github&label=&color=1f2937) | The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required. | ![Open](https://img.shields.io/badge/4%20Open-238636?style=flat-square) |
 
 #### Highlighted Pull Requests
 
@@ -74,6 +75,12 @@ Actively contributing to widely used developer tools and backend infrastructure 
 
 **[better-auth/better-auth](https://github.com/better-auth/better-auth)** <sub>(31.1k ★ · TypeScript)</sub>
 - ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#13052**](https://github.com/better-auth/better-auth/pull/13052) — fix(core,api-key): propagate database errors in getSessionFromCtx and verifyApiKey
+
+**[HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core)** <sub>(203 ★ · JavaScript)</sub>
+- ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#778**](https://github.com/HiveForensics-AI/knolo-core/pull/778) — fix(cli): reject ignored cross-subcommand flags in receipt and mount (#294)
+- ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#777**](https://github.com/HiveForensics-AI/knolo-core/pull/777) — fix(core): require own view keys in V5 merge planning and resolution (#294)
+- ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#770**](https://github.com/HiveForensics-AI/knolo-core/pull/770) — feat(examples): add Amazon Q Developer CLI MCP config, doc, and smoke test (Lane 2, #294)
+- ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#765**](https://github.com/HiveForensics-AI/knolo-core/pull/765) — ci: run core, cli, box, and mcp unit tests on Windows and macOS (#297)
 <!-- OSS-END -->
 
 ---
