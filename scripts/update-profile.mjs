@@ -15,6 +15,8 @@ import { execSync } from 'node:child_process';
 
 const USERNAME = process.env.GITHUB_USERNAME || 'mahdikarray';
 const MIN_NOTABLE_STARS = 100;
+// Repositories excluded from the OSS section (lowercased full names)
+const EXCLUDED_REPOS = new Set(['hiveforensics-ai/knolo-core']);
 const REPO_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const README_PATH = path.join(REPO_ROOT, 'README.md');
 const ASSETS_DIR = path.join(REPO_ROOT, 'assets');
@@ -126,6 +128,7 @@ async function fetchExternalPRs() {
   const repoMap = new Map();
   for (const item of relevant) {
     const fullName = item.repository_url.replace('https://api.github.com/repos/', '');
+    if (EXCLUDED_REPOS.has(fullName.toLowerCase())) continue;
     if (!repoMap.has(fullName)) {
       repoMap.set(fullName, { fullName, prs: [] });
     }
