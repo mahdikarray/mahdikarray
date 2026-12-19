@@ -68,7 +68,7 @@ Actively contributing to widely used developer tools and backend infrastructure 
 - ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#2951**](https://github.com/supabase/supabase-js/pull/2951) — perf(storage): avoid Buffer polyfill in toBase64 and lazy-load iceberg-js
 - ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#2950**](https://github.com/supabase/supabase-js/pull/2950) — fix(realtime): allow adding presence callbacks after subscribe when presence is enabled
 
-**[HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core)** <sub>(255 ★ · JavaScript)</sub>
+**[HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core)** <sub>(259 ★ · JavaScript)</sub>
 - ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square) [**#1792**](https://github.com/HiveForensics-AI/knolo-core/pull/1792) — fix(core): snapshot the embedding once before int8 quantization (#294)
 - ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square) [**#1788**](https://github.com/HiveForensics-AI/knolo-core/pull/1788) — fix(core): preserve an optional segment schema when compressing a V5 image (#294)
 - ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square) [**#1421**](https://github.com/HiveForensics-AI/knolo-core/pull/1421) — fix(core): use deterministic bytewise string sort in graph modules
@@ -276,7 +276,7 @@ Actively contributing to widely used developer tools and backend infrastructure 
 - ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#778**](https://github.com/HiveForensics-AI/knolo-core/pull/778) — fix(cli): reject ignored cross-subcommand flags in receipt and mount (#294)
 - ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#770**](https://github.com/HiveForensics-AI/knolo-core/pull/770) — feat(examples): add Amazon Q Developer CLI MCP config, doc, and smoke test (Lane 2, #294)
 
-**[calcom/cal.diy](https://github.com/calcom/cal.diy)** <sub>(50.9k ★ · TypeScript)</sub>
+**[calcom/cal.diy](https://github.com/calcom/cal.diy)** <sub>(51.0k ★ · TypeScript)</sub>
 - ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#30652**](https://github.com/calcom/cal.diy/pull/30652) — fix(ui): preserve theme text color on autofilled form fields
 
 **[fastify/fastify](https://github.com/fastify/fastify)** <sub>(37.5k ★ · JavaScript)</sub>
