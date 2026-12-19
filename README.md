@@ -1,6 +1,6 @@
 <!-- HEADER / HERO SECTION -->
 
-<h1 align="center">Hey there 👋, I'm <a href="https://karraymahdi.vercel.app">Mahdi Karray</a></h1>
+<h1 align="center">Hey there , I'm <a href="https://karraymahdi.vercel.app">Mahdi Karray</a></h1>
 <h3 align="center">Software Engineer · Open Source Contributor · Full-Stack &amp; DevOps</h3>
 
 <p align="center">
@@ -13,14 +13,14 @@
 
 ---
 
-### 💫 About Me
+###  About Me
 
 > Software Engineer focused on building reliable full-stack systems, contributing to widely adopted open-source ecosystems, and automating delivery pipelines from code to production.
 
 - 🔭 **Open Source:** Contributing bug fixes, reliability improvements, performance optimizations, and features to production ecosystems including **Redis (`node-redis`)**, **Supabase (`supabase-js`)**, **Fastify**, **Better Auth**, and **Cal.com**.
-- 🚀 **Building with:** **TypeScript, Next.js 16, React 19, Node.js, Python**, and modern cloud-native tooling.
-- ⚙️ **DevOps & Quality Engineering:** Designing CI/CD workflows, containerized deployments, and automated test suites (**Docker, Kubernetes/OpenShift, GitHub Actions, Tekton, Jenkins, Playwright, TDD/BDD, Prometheus/Grafana**).
-- 📍 Based in **Tunis, Tunisia** · Open to collaborating on open-source infrastructure and impactful software.
+- **Building with:** **TypeScript, Next.js 16, React 19, Node.js, Python**, and modern cloud-native tooling.
+- **DevOps & Quality Engineering:** Designing CI/CD workflows, containerized deployments, and automated test suites (**Docker, Kubernetes/OpenShift, GitHub Actions, Tekton, Jenkins, Playwright, TDD/BDD, Prometheus/Grafana**).
+- Based in **Tunis, Tunisia** · Open to collaborating on open-source infrastructure and impactful software.
 
 ---
 
