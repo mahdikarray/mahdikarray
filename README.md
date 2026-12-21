@@ -48,7 +48,7 @@ Actively contributing to widely used developer tools and backend infrastructure 
 
 #### Highlighted Pull Requests
 
-**[recharts/recharts](https://github.com/recharts/recharts)** <sub>(27.9k ★ · TypeScript)</sub>
+**[recharts/recharts](https://github.com/recharts/recharts)** <sub>(28.0k ★ · TypeScript)</sub>
 - ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square) [**#8520**](https://github.com/recharts/recharts/pull/8520) — refactor(state): drop runtime immer import and move immer to devDependencies
 - ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square) [**#8527**](https://github.com/recharts/recharts/pull/8527) — perf: replace remaining es-toolkit/compat helpers with core es-toolkit
 - ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square) [**#8519**](https://github.com/recharts/recharts/pull/8519) — fix(build): preserve process.env.NODE_ENV in es6 and lib builds
