@@ -48,7 +48,7 @@ Actively contributing to widely used developer tools and backend infrastructure 
 
 #### Highlighted Pull Requests
 
-**[recharts/recharts](https://github.com/recharts/recharts)** <sub>(27.9k ★ · TypeScript)</sub>
+**[recharts/recharts](https://github.com/recharts/recharts)** <sub>(28.0k ★ · TypeScript)</sub>
 - ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square) [**#8520**](https://github.com/recharts/recharts/pull/8520) — refactor(state): drop runtime immer import and move immer to devDependencies
 - ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square) [**#8527**](https://github.com/recharts/recharts/pull/8527) — perf: replace remaining es-toolkit/compat helpers with core es-toolkit
 - ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square) [**#8519**](https://github.com/recharts/recharts/pull/8519) — fix(build): preserve process.env.NODE_ENV in es6 and lib builds
@@ -70,7 +70,7 @@ Actively contributing to widely used developer tools and backend infrastructure 
 **[calcom/cal.diy](https://github.com/calcom/cal.diy)** <sub>(51.0k ★ · TypeScript)</sub>
 - ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#30652**](https://github.com/calcom/cal.diy/pull/30652) — fix(ui): preserve theme text color on autofilled form fields
 
-**[fastify/fastify](https://github.com/fastify/fastify)** <sub>(37.5k ★ · JavaScript)</sub>
+**[fastify/fastify](https://github.com/fastify/fastify)** <sub>(37.6k ★ · JavaScript)</sub>
 - ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#7290**](https://github.com/fastify/fastify/pull/7290) — fix(four-oh-four): forward URL-matching routerOptions to 404 router
 
 **[better-auth/better-auth](https://github.com/better-auth/better-auth)** <sub>(31.2k ★ · TypeScript)</sub>
