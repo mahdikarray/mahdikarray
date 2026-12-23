@@ -22,7 +22,7 @@
   <rect x="0.5" y="0.5" width="889" height="224" rx="12" fill="url(#bg3)" stroke="#30363d" />
   <rect x="1" y="1" width="888" height="3" rx="1.5" fill="url(#lineStroke)" />
   <text x="24" y="34" class="title">Contribution Activity (Last 30 Days)</text>
-  <text x="866" y="34" text-anchor="end" class="sub">523 contributions (30d) · 897 past year</text>
+  <text x="866" y="34" text-anchor="end" class="sub">521 contributions (30d) · 897 past year</text>
   <line x1="48" y1="64.0" x2="866" y2="64.0" stroke="#21262d" stroke-dasharray="3 3" />
   <text x="38" y="68.0" text-anchor="end" class="axis">116</text>
   <line x1="48" y1="95.8" x2="866" y2="95.8" stroke="#21262d" stroke-dasharray="3 3" />
@@ -33,36 +33,35 @@
   <text x="38" y="163.3" text-anchor="end" class="axis">29</text>
   <line x1="48" y1="191.0" x2="866" y2="191.0" stroke="#21262d" stroke-dasharray="3 3" />
   <text x="38" y="195.0" text-anchor="end" class="axis">0</text>
-  <path d="M 48.0 188.8 L 76.2 184.4 L 104.4 191.0 L 132.6 186.6 L 160.8 191.0 L 189.0 185.5 L 217.2 191.0 L 245.4 186.6 L 273.7 177.9 L 301.9 181.1 L 330.1 183.3 L 358.3 188.8 L 386.5 191.0 L 414.7 191.0 L 442.9 191.0 L 471.1 170.2 L 499.3 180.1 L 527.5 189.9 L 555.7 189.9 L 583.9 191.0 L 612.1 168.0 L 640.3 151.6 L 668.6 99.0 L 696.8 64.0 L 725.0 158.2 L 753.2 133.0 L 781.4 186.6 L 809.6 108.9 L 837.8 180.1 L 866.0 177.9 L 866.0 191.0 L 48.0 191.0 Z" fill="url(#areaFill)" />
-  <path d="M 48.0 188.8 L 76.2 184.4 L 104.4 191.0 L 132.6 186.6 L 160.8 191.0 L 189.0 185.5 L 217.2 191.0 L 245.4 186.6 L 273.7 177.9 L 301.9 181.1 L 330.1 183.3 L 358.3 188.8 L 386.5 191.0 L 414.7 191.0 L 442.9 191.0 L 471.1 170.2 L 499.3 180.1 L 527.5 189.9 L 555.7 189.9 L 583.9 191.0 L 612.1 168.0 L 640.3 151.6 L 668.6 99.0 L 696.8 64.0 L 725.0 158.2 L 753.2 133.0 L 781.4 186.6 L 809.6 108.9 L 837.8 180.1 L 866.0 177.9" fill="none" stroke="url(#lineStroke)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
-  <circle cx="48.0" cy="188.8" r="3.5" fill="#0d1117" stroke="#58a6ff" stroke-width="2" />
-  <circle cx="76.2" cy="184.4" r="3.5" fill="#0d1117" stroke="#58a6ff" stroke-width="2" />
-  <circle cx="132.6" cy="186.6" r="3.5" fill="#0d1117" stroke="#58a6ff" stroke-width="2" />
-  <circle cx="189.0" cy="185.5" r="3.5" fill="#0d1117" stroke="#58a6ff" stroke-width="2" />
-  <circle cx="245.4" cy="186.6" r="3.5" fill="#0d1117" stroke="#58a6ff" stroke-width="2" />
-  <circle cx="273.7" cy="177.9" r="3.5" fill="#0d1117" stroke="#58a6ff" stroke-width="2" />
-  <circle cx="301.9" cy="181.1" r="3.5" fill="#0d1117" stroke="#58a6ff" stroke-width="2" />
-  <circle cx="330.1" cy="183.3" r="3.5" fill="#0d1117" stroke="#58a6ff" stroke-width="2" />
-  <circle cx="358.3" cy="188.8" r="3.5" fill="#0d1117" stroke="#58a6ff" stroke-width="2" />
-  <circle cx="471.1" cy="170.2" r="3.5" fill="#0d1117" stroke="#58a6ff" stroke-width="2" />
-  <circle cx="499.3" cy="180.1" r="3.5" fill="#0d1117" stroke="#58a6ff" stroke-width="2" />
+  <path d="M 48.0 184.4 L 76.2 191.0 L 104.4 186.6 L 132.6 191.0 L 160.8 185.5 L 189.0 191.0 L 217.2 186.6 L 245.4 177.9 L 273.7 181.1 L 301.9 183.3 L 330.1 188.8 L 358.3 191.0 L 386.5 191.0 L 414.7 191.0 L 442.9 170.2 L 471.1 180.1 L 499.3 189.9 L 527.5 189.9 L 555.7 191.0 L 583.9 168.0 L 612.1 151.6 L 640.3 99.0 L 668.6 64.0 L 696.8 158.2 L 725.0 133.0 L 753.2 186.6 L 781.4 108.9 L 809.6 180.1 L 837.8 177.9 L 866.0 191.0 L 866.0 191.0 L 48.0 191.0 Z" fill="url(#areaFill)" />
+  <path d="M 48.0 184.4 L 76.2 191.0 L 104.4 186.6 L 132.6 191.0 L 160.8 185.5 L 189.0 191.0 L 217.2 186.6 L 245.4 177.9 L 273.7 181.1 L 301.9 183.3 L 330.1 188.8 L 358.3 191.0 L 386.5 191.0 L 414.7 191.0 L 442.9 170.2 L 471.1 180.1 L 499.3 189.9 L 527.5 189.9 L 555.7 191.0 L 583.9 168.0 L 612.1 151.6 L 640.3 99.0 L 668.6 64.0 L 696.8 158.2 L 725.0 133.0 L 753.2 186.6 L 781.4 108.9 L 809.6 180.1 L 837.8 177.9 L 866.0 191.0" fill="none" stroke="url(#lineStroke)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="48.0" cy="184.4" r="3.5" fill="#0d1117" stroke="#58a6ff" stroke-width="2" />
+  <circle cx="104.4" cy="186.6" r="3.5" fill="#0d1117" stroke="#58a6ff" stroke-width="2" />
+  <circle cx="160.8" cy="185.5" r="3.5" fill="#0d1117" stroke="#58a6ff" stroke-width="2" />
+  <circle cx="217.2" cy="186.6" r="3.5" fill="#0d1117" stroke="#58a6ff" stroke-width="2" />
+  <circle cx="245.4" cy="177.9" r="3.5" fill="#0d1117" stroke="#58a6ff" stroke-width="2" />
+  <circle cx="273.7" cy="181.1" r="3.5" fill="#0d1117" stroke="#58a6ff" stroke-width="2" />
+  <circle cx="301.9" cy="183.3" r="3.5" fill="#0d1117" stroke="#58a6ff" stroke-width="2" />
+  <circle cx="330.1" cy="188.8" r="3.5" fill="#0d1117" stroke="#58a6ff" stroke-width="2" />
+  <circle cx="442.9" cy="170.2" r="3.5" fill="#0d1117" stroke="#58a6ff" stroke-width="2" />
+  <circle cx="471.1" cy="180.1" r="3.5" fill="#0d1117" stroke="#58a6ff" stroke-width="2" />
+  <circle cx="499.3" cy="189.9" r="3.5" fill="#0d1117" stroke="#58a6ff" stroke-width="2" />
   <circle cx="527.5" cy="189.9" r="3.5" fill="#0d1117" stroke="#58a6ff" stroke-width="2" />
-  <circle cx="555.7" cy="189.9" r="3.5" fill="#0d1117" stroke="#58a6ff" stroke-width="2" />
-  <circle cx="612.1" cy="168.0" r="3.5" fill="#0d1117" stroke="#58a6ff" stroke-width="2" />
-  <circle cx="640.3" cy="151.6" r="3.5" fill="#0d1117" stroke="#58a6ff" stroke-width="2" />
-  <circle cx="668.6" cy="99.0" r="3.5" fill="#0d1117" stroke="#58a6ff" stroke-width="2" />
-  <circle cx="696.8" cy="64.0" r="3.5" fill="#0d1117" stroke="#58a6ff" stroke-width="2" />
-  <circle cx="725.0" cy="158.2" r="3.5" fill="#0d1117" stroke="#58a6ff" stroke-width="2" />
-  <circle cx="753.2" cy="133.0" r="3.5" fill="#0d1117" stroke="#58a6ff" stroke-width="2" />
-  <circle cx="781.4" cy="186.6" r="3.5" fill="#0d1117" stroke="#58a6ff" stroke-width="2" />
-  <circle cx="809.6" cy="108.9" r="3.5" fill="#0d1117" stroke="#58a6ff" stroke-width="2" />
-  <circle cx="837.8" cy="180.1" r="3.5" fill="#0d1117" stroke="#58a6ff" stroke-width="2" />
-  <circle cx="866.0" cy="177.9" r="3.5" fill="#0d1117" stroke="#58a6ff" stroke-width="2" />
-  <text x="48.0" y="213" text-anchor="middle" class="axis">11-23</text>
-  <text x="189.0" y="213" text-anchor="middle" class="axis">11-28</text>
-  <text x="330.1" y="213" text-anchor="middle" class="axis">12-03</text>
-  <text x="471.1" y="213" text-anchor="middle" class="axis">12-08</text>
-  <text x="612.1" y="213" text-anchor="middle" class="axis">12-13</text>
-  <text x="753.2" y="213" text-anchor="middle" class="axis">12-18</text>
-  <text x="866.0" y="213" text-anchor="middle" class="axis">12-22</text>
+  <circle cx="583.9" cy="168.0" r="3.5" fill="#0d1117" stroke="#58a6ff" stroke-width="2" />
+  <circle cx="612.1" cy="151.6" r="3.5" fill="#0d1117" stroke="#58a6ff" stroke-width="2" />
+  <circle cx="640.3" cy="99.0" r="3.5" fill="#0d1117" stroke="#58a6ff" stroke-width="2" />
+  <circle cx="668.6" cy="64.0" r="3.5" fill="#0d1117" stroke="#58a6ff" stroke-width="2" />
+  <circle cx="696.8" cy="158.2" r="3.5" fill="#0d1117" stroke="#58a6ff" stroke-width="2" />
+  <circle cx="725.0" cy="133.0" r="3.5" fill="#0d1117" stroke="#58a6ff" stroke-width="2" />
+  <circle cx="753.2" cy="186.6" r="3.5" fill="#0d1117" stroke="#58a6ff" stroke-width="2" />
+  <circle cx="781.4" cy="108.9" r="3.5" fill="#0d1117" stroke="#58a6ff" stroke-width="2" />
+  <circle cx="809.6" cy="180.1" r="3.5" fill="#0d1117" stroke="#58a6ff" stroke-width="2" />
+  <circle cx="837.8" cy="177.9" r="3.5" fill="#0d1117" stroke="#58a6ff" stroke-width="2" />
+  <text x="48.0" y="213" text-anchor="middle" class="axis">11-24</text>
+  <text x="189.0" y="213" text-anchor="middle" class="axis">11-29</text>
+  <text x="330.1" y="213" text-anchor="middle" class="axis">12-04</text>
+  <text x="471.1" y="213" text-anchor="middle" class="axis">12-09</text>
+  <text x="612.1" y="213" text-anchor="middle" class="axis">12-14</text>
+  <text x="753.2" y="213" text-anchor="middle" class="axis">12-19</text>
+  <text x="866.0" y="213" text-anchor="middle" class="axis">12-23</text>
 </svg>
