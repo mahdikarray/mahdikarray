@@ -24,22 +24,22 @@
   <g transform="translate(24, 66)">
     <circle cx="5" cy="-4" r="4" fill="#58a6ff" />
     <text x="18" y="0" class="label">Contributions (Past Year)</text>
-    <text x="392" y="0" text-anchor="end" class="value">989</text>
+    <text x="392" y="0" text-anchor="end" class="value">998</text>
   </g>
   <g transform="translate(24, 93)">
     <circle cx="5" cy="-4" r="4" fill="#79c0ff" />
     <text x="18" y="0" class="label">Commits (Public + Private)</text>
-    <text x="392" y="0" text-anchor="end" class="value">530</text>
+    <text x="392" y="0" text-anchor="end" class="value">533</text>
   </g>
   <g transform="translate(24, 120)">
     <circle cx="5" cy="-4" r="4" fill="#e3b341" />
     <text x="18" y="0" class="label">Notable OSS Projects</text>
-    <text x="392" y="0" text-anchor="end" class="value">7 (171.7k ★)</text>
+    <text x="392" y="0" text-anchor="end" class="value">8 (285.8k ★)</text>
   </g>
   <g transform="translate(24, 147)">
     <circle cx="5" cy="-4" r="4" fill="#a371f7" />
     <text x="18" y="0" class="label">External OSS PRs</text>
-    <text x="392" y="0" text-anchor="end" class="value">8 Merged · 9 Open</text>
+    <text x="392" y="0" text-anchor="end" class="value">8 Merged · 10 Open</text>
   </g>
   <g transform="translate(24, 174)">
     <circle cx="5" cy="-4" r="4" fill="#3fb950" />
