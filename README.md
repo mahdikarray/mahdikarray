@@ -60,7 +60,7 @@ Actively contributing to widely used developer tools and backend infrastructure 
 - ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square) [**#3694**](https://github.com/redis/node-redis/pull/3694) — test(client): cover quit() peer FIN and draining close() decode error
 - ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square) [**#3691**](https://github.com/redis/node-redis/pull/3691) — fix(client): settle draining close() when socket drops or errors
 
-**[supabase/supabase-js](https://github.com/supabase/supabase-js)** <sub>(4.6k ★ · TypeScript)</sub>
+**[supabase/supabase-js](https://github.com/supabase/supabase-js)** <sub>(4.7k ★ · TypeScript)</sub>
 - ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square) [**#2925**](https://github.com/supabase/supabase-js/pull/2925) — docs(repo): fix npm badge URL in README and Node.js requirement in CONTRIBUTING
 - ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#2956**](https://github.com/supabase/supabase-js/pull/2956) — feat(storage): support byte range option in download()
 - ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#2955**](https://github.com/supabase/supabase-js/pull/2955) — feat(postgrest): expose urlLengthLimit and toURL() for pre-flight checks
