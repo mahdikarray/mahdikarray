@@ -31,24 +31,24 @@ Actively contributing to widely used developer tools and backend infrastructure 
 <!-- OSS-START -->
 <p align="center">
   <img src="https://img.shields.io/badge/Notable%20OSS%20Projects-11-58a6ff?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="Notable OSS Projects" />
-  <img src="https://img.shields.io/badge/Combined%20Repo%20Stars-306k%2B-e3b341?style=for-the-badge&logo=github&logoColor=white" alt="Combined Repo Stars" />
-  <img src="https://img.shields.io/badge/Merged%20PRs-8-8957e5?style=for-the-badge&logo=git&logoColor=white" alt="Merged PRs" />
+  <img src="https://img.shields.io/badge/Combined%20Repo%20Stars-384k%2B-e3b341?style=for-the-badge&logo=github&logoColor=white" alt="Combined Repo Stars" />
+  <img src="https://img.shields.io/badge/Merged%20PRs-10-8957e5?style=for-the-badge&logo=git&logoColor=white" alt="Merged PRs" />
   <img src="https://img.shields.io/badge/Active%20PRs-14-238636?style=for-the-badge&logo=github&logoColor=white" alt="Active PRs" />
 </p>
 
 | Repository | Stars | Engineering Focus | Status |
 | :--- | :---: | :--- | :---: |
-| [**`recharts/recharts`**](https://github.com/recharts/recharts)<br/><sub>recharts · TypeScript</sub> | ![stars](https://img.shields.io/github/stars/recharts/recharts?style=flat-square&logo=github&label=&color=1f2937) | Redefined chart library built with React and D3 | ![Merged](https://img.shields.io/badge/3%20Merged-8957e5?style=flat-square) |
+| [**`recharts/recharts`**](https://github.com/recharts/recharts)<br/><sub>recharts · TypeScript</sub> | ![stars](https://img.shields.io/github/stars/recharts/recharts?style=flat-square&logo=github&label=&color=1f2937) | Redefined chart library built with React and D3 | ![Merged](https://img.shields.io/badge/3%20Merged-8957e5?style=flat-square)<br/>![Open](https://img.shields.io/badge/1%20Open-238636?style=flat-square) |
 | [**`redis/node-redis`**](https://github.com/redis/node-redis)<br/><sub>Redis Node.js Client · TypeScript</sub> | ![stars](https://img.shields.io/github/stars/redis/node-redis?style=flat-square&logo=github&label=&color=1f2937) | Socket lifecycle, Sentinel & Cluster Pub/Sub failover, client reliability | ![Merged](https://img.shields.io/badge/4%20Merged-8957e5?style=flat-square) |
 | [**`supabase/supabase-js`**](https://github.com/supabase/supabase-js)<br/><sub>Supabase JS Client · TypeScript</sub> | ![stars](https://img.shields.io/github/stars/supabase/supabase-js?style=flat-square&logo=github&label=&color=1f2937) | Storage byte-range & perf, PostgREST, Auth OAuth, Realtime presence | ![Merged](https://img.shields.io/badge/1%20Merged-8957e5?style=flat-square)<br/>![Open](https://img.shields.io/badge/5%20Open-238636?style=flat-square) |
+| [**`dreamshiftdev/dreamshift`**](https://github.com/dreamshiftdev/dreamshift)<br/><sub>dreamshift · TypeScript</sub> | ![stars](https://img.shields.io/github/stars/dreamshiftdev/dreamshift?style=flat-square&logo=github&label=&color=1f2937) | Background AI agents with your tools, logins and connectors. They work until done and bring you only what needs you. Self-hosted, any model, web, desktop and phone apps. | ![Merged](https://img.shields.io/badge/2%20Merged-8957e5?style=flat-square) |
 | [**`tauri-apps/tauri`**](https://github.com/tauri-apps/tauri)<br/><sub>tauri · Rust</sub> | ![stars](https://img.shields.io/github/stars/tauri-apps/tauri?style=flat-square&logo=github&label=&color=1f2937) | Build smaller, faster, and more secure desktop and mobile applications with a web frontend. | ![Open](https://img.shields.io/badge/1%20Open-238636?style=flat-square) |
+| [**`hoppscotch/hoppscotch`**](https://github.com/hoppscotch/hoppscotch)<br/><sub>hoppscotch · TypeScript</sub> | ![stars](https://img.shields.io/github/stars/hoppscotch/hoppscotch?style=flat-square&logo=github&label=&color=1f2937) | Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia | ![Open](https://img.shields.io/badge/1%20Open-238636?style=flat-square) |
 | [**`calcom/cal.diy`**](https://github.com/calcom/cal.diy)<br/><sub>Cal.com · TypeScript</sub> | ![stars](https://img.shields.io/github/stars/calcom/cal.diy?style=flat-square&logo=github&label=&color=1f2937) | Design system & autofill theme fidelity | ![Open](https://img.shields.io/badge/1%20Open-238636?style=flat-square) |
 | [**`fastify/fastify`**](https://github.com/fastify/fastify)<br/><sub>Fastify · JavaScript</sub> | ![stars](https://img.shields.io/github/stars/fastify/fastify?style=flat-square&logo=github&label=&color=1f2937) | Core 404 router & URL-matching option forwarding | ![Open](https://img.shields.io/badge/1%20Open-238636?style=flat-square) |
 | [**`better-auth/better-auth`**](https://github.com/better-auth/better-auth)<br/><sub>Better Auth · TypeScript</sub> | ![stars](https://img.shields.io/github/stars/better-auth/better-auth?style=flat-square&logo=github&label=&color=1f2937) | Session & API-key core database error propagation | ![Open](https://img.shields.io/badge/1%20Open-238636?style=flat-square) |
-| [**`scalar/scalar`**](https://github.com/scalar/scalar)<br/><sub>scalar · TypeScript</sub> | ![stars](https://img.shields.io/github/stars/scalar/scalar?style=flat-square&logo=github&label=&color=1f2937) | Scalar is an open-source API platform:　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　🌐 Modern REST API Client　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　📖 Beautiful API References　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　✨ 1st-Class OpenAPI/Swagger Support | ![Open](https://img.shields.io/badge/1%20Open-238636?style=flat-square) |
-| [**`open-telemetry/opentelemetry-js`**](https://github.com/open-telemetry/opentelemetry-js)<br/><sub>opentelemetry-js · TypeScript</sub> | ![stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-js?style=flat-square&logo=github&label=&color=1f2937) | OpenTelemetry JavaScript Client | ![Open](https://img.shields.io/badge/1%20Open-238636?style=flat-square) |
+| [**`scalar/scalar`**](https://github.com/scalar/scalar)<br/><sub>scalar · TypeScript</sub> | ![stars](https://img.shields.io/github/stars/scalar/scalar?style=flat-square&logo=github&label=&color=1f2937) | Scalar is an open-source API platform:　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　🌐 Modern REST API Client　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　📖 Beautiful API References　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　✨ 1st-Class OpenAPI/Swagger Support | ![Open](https://img.shields.io/badge/2%20Open-238636?style=flat-square) |
 | [**`getdozer/dozer`**](https://github.com/getdozer/dozer)<br/><sub>dozer · Rust</sub> | ![stars](https://img.shields.io/github/stars/getdozer/dozer?style=flat-square&logo=github&label=&color=1f2937) | Dozer is a real-time data movement tool that leverages CDC from various sources and moves data into various sinks. | ![Open](https://img.shields.io/badge/1%20Open-238636?style=flat-square) |
-| [**`dreamshiftdev/dreamshift`**](https://github.com/dreamshiftdev/dreamshift)<br/><sub>dreamshift · TypeScript</sub> | ![stars](https://img.shields.io/github/stars/dreamshiftdev/dreamshift?style=flat-square&logo=github&label=&color=1f2937) | Background AI agents with your tools, logins and connectors. They work until done and bring you only what needs you. Self-hosted, any model, web, desktop and phone apps. | ![Open](https://img.shields.io/badge/2%20Open-238636?style=flat-square) |
 
 #### Highlighted Pull Requests
 
@@ -56,6 +56,7 @@ Actively contributing to widely used developer tools and backend infrastructure 
 - ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square) [**#8520**](https://github.com/recharts/recharts/pull/8520) — refactor(state): drop runtime immer import and move immer to devDependencies
 - ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square) [**#8527**](https://github.com/recharts/recharts/pull/8527) — perf: replace remaining es-toolkit/compat helpers with core es-toolkit
 - ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square) [**#8519**](https://github.com/recharts/recharts/pull/8519) — fix(build): preserve process.env.NODE_ENV in es6 and lib builds
+- ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#8861**](https://github.com/recharts/recharts/pull/8861) — fix(util): support scientific notation in reduceCSSCalc
 
 **[redis/node-redis](https://github.com/redis/node-redis)** <sub>(17.6k ★ · TypeScript)</sub>
 - ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square) [**#3690**](https://github.com/redis/node-redis/pull/3690) — fix(cluster): re-pick pub/sub node off unreachable nodes during topology refresh
@@ -71,8 +72,15 @@ Actively contributing to widely used developer tools and backend infrastructure 
 - ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#2951**](https://github.com/supabase/supabase-js/pull/2951) — perf(storage): avoid Buffer polyfill in toBase64 and lazy-load iceberg-js
 - ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#2950**](https://github.com/supabase/supabase-js/pull/2950) — fix(realtime): allow adding presence callbacks after subscribe when presence is enabled
 
+**[dreamshiftdev/dreamshift](https://github.com/dreamshiftdev/dreamshift)** <sub>(492 ★ · TypeScript)</sub>
+- ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square) [**#8182**](https://github.com/dreamshiftdev/dreamshift/pull/8182) — Bots: End Bot clears open handover offer and closes its card (#8178)
+- ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square) [**#8179**](https://github.com/dreamshiftdev/dreamshift/pull/8179) — Push: held teammate messages follow Questions instead of Logins and handovers (#8163)
+
 **[tauri-apps/tauri](https://github.com/tauri-apps/tauri)** <sub>(114.3k ★ · Rust)</sub>
 - ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#16903**](https://github.com/tauri-apps/tauri/pull/16903) — fix(runtime-wry): defer WebContext cleanup when store lock is held on current thread
+
+**[hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch)** <sub>(81.2k ★ · TypeScript)</sub>
+- ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#6965**](https://github.com/hoppscotch/hoppscotch/pull/6965) — fix(common): anchor local IP regexes when inferring curl URL protocol
 
 **[calcom/cal.diy](https://github.com/calcom/cal.diy)** <sub>(51.1k ★ · TypeScript)</sub>
 - ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#30652**](https://github.com/calcom/cal.diy/pull/30652) — fix(ui): preserve theme text color on autofilled form fields
@@ -84,17 +92,11 @@ Actively contributing to widely used developer tools and backend infrastructure 
 - ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#13052**](https://github.com/better-auth/better-auth/pull/13052) — fix(core,api-key): propagate database errors in getSessionFromCtx and verifyApiKey
 
 **[scalar/scalar](https://github.com/scalar/scalar)** <sub>(16.6k ★ · TypeScript)</sub>
+- ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#11662**](https://github.com/scalar/scalar/pull/11662) — fix(snippetz): avoid invalid F# triple-quoted JSON string literals
 - ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#11660**](https://github.com/scalar/scalar/pull/11660) — fix(snippetz): escape object keys and HTTP method in Objective-C snippets
-
-**[open-telemetry/opentelemetry-js](https://github.com/open-telemetry/opentelemetry-js)** <sub>(3.6k ★ · TypeScript)</sub>
-- ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#7524**](https://github.com/open-telemetry/opentelemetry-js/pull/7524) — fix(sdk-logs): reset flushing state and preserve logs when in-flight forceFlush rejects
 
 **[getdozer/dozer](https://github.com/getdozer/dozer)** <sub>(1.6k ★ · Rust)</sub>
 - ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#2571**](https://github.com/getdozer/dozer/pull/2571) — fix(dozer-sql): handle SQL three-valued NULL semantics in IN list (#1659)
-
-**[dreamshiftdev/dreamshift](https://github.com/dreamshiftdev/dreamshift)** <sub>(480 ★ · TypeScript)</sub>
-- ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#8182**](https://github.com/dreamshiftdev/dreamshift/pull/8182) — Bots: End Bot clears open handover offer and closes its card (#8178)
-- ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#8179**](https://github.com/dreamshiftdev/dreamshift/pull/8179) — Push: held teammate messages follow Questions instead of Logins and handovers (#8163)
 <!-- OSS-END -->
 
 ---
