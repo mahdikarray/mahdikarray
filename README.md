@@ -33,7 +33,7 @@ Actively contributing to widely used developer tools and backend infrastructure 
   <img src="https://img.shields.io/badge/Notable%20OSS%20Projects-11-58a6ff?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="Notable OSS Projects" />
   <img src="https://img.shields.io/badge/Combined%20Repo%20Stars-384k%2B-e3b341?style=for-the-badge&logo=github&logoColor=white" alt="Combined Repo Stars" />
   <img src="https://img.shields.io/badge/Merged%20PRs-10-8957e5?style=for-the-badge&logo=git&logoColor=white" alt="Merged PRs" />
-  <img src="https://img.shields.io/badge/Active%20PRs-14-238636?style=for-the-badge&logo=github&logoColor=white" alt="Active PRs" />
+  <img src="https://img.shields.io/badge/Active%20PRs-15-238636?style=for-the-badge&logo=github&logoColor=white" alt="Active PRs" />
 </p>
 
 | Repository | Stars | Engineering Focus | Status |
@@ -47,7 +47,7 @@ Actively contributing to widely used developer tools and backend infrastructure 
 | [**`calcom/cal.diy`**](https://github.com/calcom/cal.diy)<br/><sub>Cal.com · TypeScript</sub> | ![stars](https://img.shields.io/github/stars/calcom/cal.diy?style=flat-square&logo=github&label=&color=1f2937) | Design system & autofill theme fidelity | ![Open](https://img.shields.io/badge/1%20Open-238636?style=flat-square) |
 | [**`fastify/fastify`**](https://github.com/fastify/fastify)<br/><sub>Fastify · JavaScript</sub> | ![stars](https://img.shields.io/github/stars/fastify/fastify?style=flat-square&logo=github&label=&color=1f2937) | Core 404 router & URL-matching option forwarding | ![Open](https://img.shields.io/badge/1%20Open-238636?style=flat-square) |
 | [**`better-auth/better-auth`**](https://github.com/better-auth/better-auth)<br/><sub>Better Auth · TypeScript</sub> | ![stars](https://img.shields.io/github/stars/better-auth/better-auth?style=flat-square&logo=github&label=&color=1f2937) | Session & API-key core database error propagation | ![Open](https://img.shields.io/badge/1%20Open-238636?style=flat-square) |
-| [**`scalar/scalar`**](https://github.com/scalar/scalar)<br/><sub>scalar · TypeScript</sub> | ![stars](https://img.shields.io/github/stars/scalar/scalar?style=flat-square&logo=github&label=&color=1f2937) | Scalar is an open-source API platform:　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　🌐 Modern REST API Client　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　📖 Beautiful API References　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　✨ 1st-Class OpenAPI/Swagger Support | ![Open](https://img.shields.io/badge/2%20Open-238636?style=flat-square) |
+| [**`scalar/scalar`**](https://github.com/scalar/scalar)<br/><sub>scalar · TypeScript</sub> | ![stars](https://img.shields.io/github/stars/scalar/scalar?style=flat-square&logo=github&label=&color=1f2937) | Scalar is an open-source API platform:　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　🌐 Modern REST API Client　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　📖 Beautiful API References　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　✨ 1st-Class OpenAPI/Swagger Support | ![Open](https://img.shields.io/badge/3%20Open-238636?style=flat-square) |
 | [**`getdozer/dozer`**](https://github.com/getdozer/dozer)<br/><sub>dozer · Rust</sub> | ![stars](https://img.shields.io/github/stars/getdozer/dozer?style=flat-square&logo=github&label=&color=1f2937) | Dozer is a real-time data movement tool that leverages CDC from various sources and moves data into various sinks. | ![Open](https://img.shields.io/badge/1%20Open-238636?style=flat-square) |
 
 #### Highlighted Pull Requests
@@ -72,7 +72,7 @@ Actively contributing to widely used developer tools and backend infrastructure 
 - ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#2951**](https://github.com/supabase/supabase-js/pull/2951) — perf(storage): avoid Buffer polyfill in toBase64 and lazy-load iceberg-js
 - ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#2950**](https://github.com/supabase/supabase-js/pull/2950) — fix(realtime): allow adding presence callbacks after subscribe when presence is enabled
 
-**[dreamshiftdev/dreamshift](https://github.com/dreamshiftdev/dreamshift)** <sub>(492 ★ · TypeScript)</sub>
+**[dreamshiftdev/dreamshift](https://github.com/dreamshiftdev/dreamshift)** <sub>(497 ★ · TypeScript)</sub>
 - ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square) [**#8182**](https://github.com/dreamshiftdev/dreamshift/pull/8182) — Bots: End Bot clears open handover offer and closes its card (#8178)
 - ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square) [**#8179**](https://github.com/dreamshiftdev/dreamshift/pull/8179) — Push: held teammate messages follow Questions instead of Logins and handovers (#8163)
 
@@ -92,6 +92,7 @@ Actively contributing to widely used developer tools and backend infrastructure 
 - ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#13052**](https://github.com/better-auth/better-auth/pull/13052) — fix(core,api-key): propagate database errors in getSessionFromCtx and verifyApiKey
 
 **[scalar/scalar](https://github.com/scalar/scalar)** <sub>(16.6k ★ · TypeScript)</sub>
+- ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#11665**](https://github.com/scalar/scalar/pull/11665) — fix(snippetz): guard JSON.parse in ofetch and undici snippets
 - ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#11662**](https://github.com/scalar/scalar/pull/11662) — fix(snippetz): avoid invalid F# triple-quoted JSON string literals
 - ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#11660**](https://github.com/scalar/scalar/pull/11660) — fix(snippetz): escape object keys and HTTP method in Objective-C snippets
 
