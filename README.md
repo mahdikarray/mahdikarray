@@ -90,7 +90,7 @@ Actively contributing to widely used developer tools and backend infrastructure 
 - ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#2951**](https://github.com/supabase/supabase-js/pull/2951) — perf(storage): avoid Buffer polyfill in toBase64 and lazy-load iceberg-js
 - ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#2950**](https://github.com/supabase/supabase-js/pull/2950) — fix(realtime): allow adding presence callbacks after subscribe when presence is enabled
 
-**[dreamshiftdev/dreamshift](https://github.com/dreamshiftdev/dreamshift)** <sub>(521 ★ · TypeScript)</sub>
+**[dreamshiftdev/dreamshift](https://github.com/dreamshiftdev/dreamshift)** <sub>(524 ★ · TypeScript)</sub>
 - ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square) [**#8182**](https://github.com/dreamshiftdev/dreamshift/pull/8182) — Bots: End Bot clears open handover offer and closes its card (#8178)
 - ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square) [**#8179**](https://github.com/dreamshiftdev/dreamshift/pull/8179) — Push: held teammate messages follow Questions instead of Logins and handovers (#8163)
 
@@ -106,7 +106,7 @@ Actively contributing to widely used developer tools and backend infrastructure 
 **[fastify/fastify](https://github.com/fastify/fastify)** <sub>(37.6k ★ · JavaScript)</sub>
 - ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#7290**](https://github.com/fastify/fastify/pull/7290) — fix(four-oh-four): forward URL-matching routerOptions to 404 router
 
-**[better-auth/better-auth](https://github.com/better-auth/better-auth)** <sub>(31.2k ★ · TypeScript)</sub>
+**[better-auth/better-auth](https://github.com/better-auth/better-auth)** <sub>(31.3k ★ · TypeScript)</sub>
 - ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#13052**](https://github.com/better-auth/better-auth/pull/13052) — fix(core,api-key): propagate database errors in getSessionFromCtx and verifyApiKey
 
 **[scalar/scalar](https://github.com/scalar/scalar)** <sub>(16.6k ★ · TypeScript)</sub>
