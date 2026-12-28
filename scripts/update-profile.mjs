@@ -27,9 +27,25 @@ const REPO_METADATA = {
     label: 'Redis Node.js Client',
     focus: 'Socket lifecycle, Sentinel & Cluster Pub/Sub failover, client reliability',
   },
+  'recharts/recharts': {
+    label: 'Recharts',
+    focus: 'Bundle & runtime perf (immer removal, es-toolkit), NODE_ENV builds, CSS calc parsing',
+  },
   'supabase/supabase-js': {
     label: 'Supabase JS Client',
     focus: 'Storage byte-range & perf, PostgREST, Auth OAuth, Realtime presence',
+  },
+  'dreamshiftdev/dreamshift': {
+    label: 'Dreamshift',
+    focus: 'AI-agent bot handover lifecycle & push notification routing',
+  },
+  'tauri-apps/tauri': {
+    label: 'Tauri',
+    focus: 'Wry runtime lock safety & deferred WebContext cleanup (Rust)',
+  },
+  'hoppscotch/hoppscotch': {
+    label: 'Hoppscotch',
+    focus: 'cURL URL-protocol inference & local IP regex anchoring',
   },
   'fastify/fastify': {
     label: 'Fastify',
@@ -42,6 +58,14 @@ const REPO_METADATA = {
   'calcom/cal.diy': {
     label: 'Cal.com',
     focus: 'Design system & autofill theme fidelity',
+  },
+  'scalar/scalar': {
+    label: 'Scalar',
+    focus: 'OpenAPI snippet generation escaping & JSON parsing safety',
+  },
+  'getdozer/dozer': {
+    label: 'Dozer',
+    focus: 'SQL three-valued NULL semantics in streaming IN-list queries (Rust)',
   },
 };
 
