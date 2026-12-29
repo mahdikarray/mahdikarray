@@ -90,14 +90,14 @@ Actively contributing to widely used developer tools and backend infrastructure 
 - ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#2951**](https://github.com/supabase/supabase-js/pull/2951) — perf(storage): avoid Buffer polyfill in toBase64 and lazy-load iceberg-js
 - ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#2950**](https://github.com/supabase/supabase-js/pull/2950) — fix(realtime): allow adding presence callbacks after subscribe when presence is enabled
 
-**[dreamshiftdev/dreamshift](https://github.com/dreamshiftdev/dreamshift)** <sub>(532 ★ · TypeScript)</sub>
+**[dreamshiftdev/dreamshift](https://github.com/dreamshiftdev/dreamshift)** <sub>(546 ★ · TypeScript)</sub>
 - ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square) [**#8182**](https://github.com/dreamshiftdev/dreamshift/pull/8182) — Bots: End Bot clears open handover offer and closes its card (#8178)
 - ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square) [**#8179**](https://github.com/dreamshiftdev/dreamshift/pull/8179) — Push: held teammate messages follow Questions instead of Logins and handovers (#8163)
 
-**[tauri-apps/tauri](https://github.com/tauri-apps/tauri)** <sub>(114.3k ★ · Rust)</sub>
+**[tauri-apps/tauri](https://github.com/tauri-apps/tauri)** <sub>(114.4k ★ · Rust)</sub>
 - ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#16903**](https://github.com/tauri-apps/tauri/pull/16903) — fix(runtime-wry): defer WebContext cleanup when store lock is held on current thread
 
-**[hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch)** <sub>(81.2k ★ · TypeScript)</sub>
+**[hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch)** <sub>(81.3k ★ · TypeScript)</sub>
 - ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#6965**](https://github.com/hoppscotch/hoppscotch/pull/6965) — fix(common): anchor local IP regexes when inferring curl URL protocol
 
 **[calcom/cal.diy](https://github.com/calcom/cal.diy)** <sub>(51.2k ★ · TypeScript)</sub>
