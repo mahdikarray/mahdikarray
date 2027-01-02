@@ -51,13 +51,13 @@ Actively contributing to widely used developer tools and backend infrastructure 
   <img src="https://img.shields.io/badge/Notable%20OSS%20Projects-11-58a6ff?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="Notable OSS Projects" />
   <img src="https://img.shields.io/badge/Combined%20Repo%20Stars-384k%2B-e3b341?style=for-the-badge&logo=github&logoColor=white" alt="Combined Repo Stars" />
   <img src="https://img.shields.io/badge/Merged%20PRs-10-8957e5?style=for-the-badge&logo=git&logoColor=white" alt="Merged PRs" />
-  <img src="https://img.shields.io/badge/Active%20PRs-15-238636?style=for-the-badge&logo=github&logoColor=white" alt="Active PRs" />
+  <img src="https://img.shields.io/badge/Active%20PRs-16-238636?style=for-the-badge&logo=github&logoColor=white" alt="Active PRs" />
 </p>
 
 | Repository | Stars | Engineering Focus | Status |
 | :--- | :---: | :--- | :---: |
 | [**`recharts/recharts`**](https://github.com/recharts/recharts)<br/><sub>Recharts · TypeScript</sub> | ![stars](https://img.shields.io/github/stars/recharts/recharts?style=flat-square&logo=github&label=&color=1f2937) | Bundle & runtime perf (immer removal, es-toolkit), NODE_ENV builds, CSS calc parsing | ![Merged](https://img.shields.io/badge/3%20Merged-8957e5?style=flat-square)<br/>![Open](https://img.shields.io/badge/1%20Open-238636?style=flat-square) |
-| [**`redis/node-redis`**](https://github.com/redis/node-redis)<br/><sub>Redis Node.js Client · TypeScript</sub> | ![stars](https://img.shields.io/github/stars/redis/node-redis?style=flat-square&logo=github&label=&color=1f2937) | Socket lifecycle, Sentinel & Cluster Pub/Sub failover, client reliability | ![Merged](https://img.shields.io/badge/4%20Merged-8957e5?style=flat-square) |
+| [**`redis/node-redis`**](https://github.com/redis/node-redis)<br/><sub>Redis Node.js Client · TypeScript</sub> | ![stars](https://img.shields.io/github/stars/redis/node-redis?style=flat-square&logo=github&label=&color=1f2937) | Socket lifecycle, Sentinel & Cluster Pub/Sub failover, client reliability | ![Merged](https://img.shields.io/badge/4%20Merged-8957e5?style=flat-square)<br/>![Open](https://img.shields.io/badge/1%20Open-238636?style=flat-square) |
 | [**`supabase/supabase-js`**](https://github.com/supabase/supabase-js)<br/><sub>Supabase JS Client · TypeScript</sub> | ![stars](https://img.shields.io/github/stars/supabase/supabase-js?style=flat-square&logo=github&label=&color=1f2937) | Storage byte-range & perf, PostgREST, Auth OAuth, Realtime presence | ![Merged](https://img.shields.io/badge/1%20Merged-8957e5?style=flat-square)<br/>![Open](https://img.shields.io/badge/5%20Open-238636?style=flat-square) |
 | [**`dreamshiftdev/dreamshift`**](https://github.com/dreamshiftdev/dreamshift)<br/><sub>Dreamshift · TypeScript</sub> | ![stars](https://img.shields.io/github/stars/dreamshiftdev/dreamshift?style=flat-square&logo=github&label=&color=1f2937) | AI-agent bot handover lifecycle & push notification routing | ![Merged](https://img.shields.io/badge/2%20Merged-8957e5?style=flat-square) |
 | [**`tauri-apps/tauri`**](https://github.com/tauri-apps/tauri)<br/><sub>Tauri · Rust</sub> | ![stars](https://img.shields.io/github/stars/tauri-apps/tauri?style=flat-square&logo=github&label=&color=1f2937) | Wry runtime lock safety & deferred WebContext cleanup (Rust) | ![Open](https://img.shields.io/badge/1%20Open-238636?style=flat-square) |
@@ -81,6 +81,7 @@ Actively contributing to widely used developer tools and backend infrastructure 
 - ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square) [**#3693**](https://github.com/redis/node-redis/pull/3693) — fix(sentinel): destroy still-connecting PubSub client in PubSubProxy.destroy()
 - ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square) [**#3694**](https://github.com/redis/node-redis/pull/3694) — test(client): cover quit() peer FIN and draining close() decode error
 - ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square) [**#3691**](https://github.com/redis/node-redis/pull/3691) — fix(client): settle draining close() when socket drops or errors
+- ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#3823**](https://github.com/redis/node-redis/pull/3823) — fix(search): honor DOUBLE typeMapping and preserve numeric suggestions in FT.SPELLCHECK
 
 **[supabase/supabase-js](https://github.com/supabase/supabase-js)** <sub>(4.7k ★ · TypeScript)</sub>
 - ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square) [**#2925**](https://github.com/supabase/supabase-js/pull/2925) — docs(repo): fix npm badge URL in README and Node.js requirement in CONTRIBUTING
@@ -90,7 +91,7 @@ Actively contributing to widely used developer tools and backend infrastructure 
 - ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#2951**](https://github.com/supabase/supabase-js/pull/2951) — perf(storage): avoid Buffer polyfill in toBase64 and lazy-load iceberg-js
 - ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) [**#2950**](https://github.com/supabase/supabase-js/pull/2950) — fix(realtime): allow adding presence callbacks after subscribe when presence is enabled
 
-**[dreamshiftdev/dreamshift](https://github.com/dreamshiftdev/dreamshift)** <sub>(621 ★ · TypeScript)</sub>
+**[dreamshiftdev/dreamshift](https://github.com/dreamshiftdev/dreamshift)** <sub>(623 ★ · TypeScript)</sub>
 - ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square) [**#8182**](https://github.com/dreamshiftdev/dreamshift/pull/8182) — Bots: End Bot clears open handover offer and closes its card (#8178)
 - ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square) [**#8179**](https://github.com/dreamshiftdev/dreamshift/pull/8179) — Push: held teammate messages follow Questions instead of Logins and handovers (#8163)
 
